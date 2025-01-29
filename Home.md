@@ -1,0 +1,1 @@
+This is a simple and efficient web-based tool designed to convert CGPA to Percentage for Savitribai Phule Pune University (SPPU) students. It follows the official SPPU conversion formula to ensure accurate results.
